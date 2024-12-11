@@ -1,0 +1,1 @@
+The idea of this project is to make a clean and easy to use task manager, that can be connected with google calendar.
